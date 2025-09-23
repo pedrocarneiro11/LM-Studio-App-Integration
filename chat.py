@@ -4,6 +4,7 @@ import lmstudio as lms
 import PySimpleGUI as sg
 import asyncio
 
+#TODO: QUANDO O FRONT END ESTIVER PRONTO, A FUNCAO EXECUTE_CHAT DEVERÁ RECEBER OS VALORES DO INPUT, E A FUNÇÃO ASSINCRONA RESULT DEVERÁ RESPONDER O PROMPT INSERIDO NO INPUT
 class chat:
     def __init__(self):
         pass
