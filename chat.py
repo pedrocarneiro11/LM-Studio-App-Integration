@@ -3,14 +3,16 @@
 import lmstudio as lms
 import asyncio
 
-LLM_model = "deepseek/deepseek-r1-0528-qwen3-8b"
+class chat:
+    def __init__(self):
+        pass
 
-async def main():
-    async with lms.AsyncClient() as client:
-        model = await client.llm.model(LLM_model)
-        result = await model.respond("What is the meaning of life?")
+    LLM_model = "deepseek/deepseek-r1-0528-qwen3-8b"
 
-    print(result)
+    async def execute_chat(self):
+        async with lms.AsyncClient() as client:
+            model = await client.llm.model(self.LLM_model)
+            result = await model.respond("What is the meaning of life?")
 
-if __name__ == "__main__":
-    asyncio.run(main())
+        print(result)
+
