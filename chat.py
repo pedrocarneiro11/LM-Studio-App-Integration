@@ -1,6 +1,7 @@
 # Note: assumes use of an async function or the "python -m asyncio" asynchronous REPL
 # Requires Python SDK version 1.5.0 or later
 import lmstudio as lms
+import PySimpleGUI as sg
 import asyncio
 
 class chat:
@@ -15,4 +16,6 @@ class chat:
             result = await model.respond("What is the meaning of life?")
 
         print(result)
+        
+        return result
 
