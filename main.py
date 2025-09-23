@@ -19,8 +19,76 @@ chat_instance = chat()
 app, rt = fast_app(live=True)
 
 @rt('/')
-def get(): return Div(P('Hello World! 1234'), hx_get="/change")
+def get():
+    page = Html(
+        Head(Title('Chat com LLM')),
+        Body(
+            Div(
+            P('Digite seu prompt'),
+            Input(placeholder="Digite seu prompt aqui... ", id="prompt-input"),
+            Button("Enviar Prompt"),
+            
+            hx_get="/change"
+            )
+        )        
+    )
+
+    return page
+
+
 serve()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 # ---------------- ------------------- ------------------------------ -------------------
