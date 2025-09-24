@@ -29,7 +29,7 @@
 	}
 
 	function attachAutoExpand(inputSelector) {
-		var elements = document.querySelectorAll(inputSelector);
+		let elements = document.querySelectorAll(inputSelector);
 		elements.forEach(function(element) {
 			// altura inicial
 			element.style.overflowY = 'hidden';
