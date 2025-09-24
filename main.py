@@ -3,7 +3,7 @@ from reactpy import component, html, run
 import asyncio
 import os
 
-from chat import chat
+from Python.chat import chat
 from reactpy import component, html, run
 from reactpy.backend.flask import configure
 
