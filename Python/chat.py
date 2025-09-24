@@ -11,10 +11,10 @@ class chat:
 
     LLM_model = "deepseek/deepseek-r1-0528-qwen3-8b"
 
-    async def execute_chat(self):
+    async def execute_chat(self, prompt):
         async with lms.AsyncClient() as client:
             model = await client.llm.model(self.LLM_model)
-            result = await model.respond("What is the meaning of life?")
+            result = await model.respond(prompt)
 
         print(result)
         
