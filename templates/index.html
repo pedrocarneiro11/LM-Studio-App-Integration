@@ -8,9 +8,14 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
 
     <script src="{{url_for('static', filename='script.js')}}"></script>
+    <script src="{{url_for('static', filename='expandinput.js')}}"></script>
 </head>
 <body>
-    <h1> Hello World 123</h1>
-    <button onclick="clickme()"> Teste </button>
+    <h1> Chat with LLM </h1>
+    <!--    -->
+    <label></label>
+    <textarea class="expandable_input" placeholder="Digite sua mensagem: " rows="1"></textarea>
+    <!--    -->
+    <button onclick="clickme()"> Send message </button>
 </body>
 </html>

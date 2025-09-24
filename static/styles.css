@@ -2,3 +2,33 @@ h1 {
     color: blue;
     
 }
+
+.message {
+    display: block;
+    width: 10%;
+    overflow: hidden;
+    resize: both;
+    min-height: 40px;
+    line-height: 10px;
+}
+
+.message[contenteditable]:empty::before {
+  content: "Placeholder still possible";
+  color: gray;
+}
+
+.expandable_input {
+min-width: 95vw;
+max-width: 95vw;
+padding: 10px;
+border: 1px solid #ddd;
+display: block;
+margin: 12px 12px 12px 12px;
+}
+
+label {
+font-weight: 600;
+font-size: 16px;
+color: #444;
+margin-bottom: 10px;
+}
