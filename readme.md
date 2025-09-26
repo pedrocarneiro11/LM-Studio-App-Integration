@@ -33,12 +33,13 @@ Este projeto integra uma interface web com uma LLM (Large Language Model) rodand
 
 ## Como Usar
 1. Inicie o LM Studio e carregue uma LLM local.
-2. Execute o backend Flask:
+2. No arquivo chat.py, substitua a variável "LLM_model" com o nome da LLM que você irá carregar no LM Studio(eu usei como exemplo a LLM "deepseek/deepseek-r1-0528-qwen3-8b" da DeepSeek)
+3. Execute o backend Flask:
    ```bash
    python main.py
    ```
-3. Acesse `http://127.0.0.1:5000` no navegador.
-4. Digite sua pergunta e envie para receber a resposta da LLM.
+4. Acesse `http://127.0.0.1:5000` no navegador.
+5. Digite seu prompt e envie para receber a resposta da LLM.
 
 ## Observações
 - O LM Studio deve estar rodando e acessível para que o backend consiga obter respostas da LLM.
