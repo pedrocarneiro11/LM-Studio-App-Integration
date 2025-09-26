@@ -1,5 +1,7 @@
 # LM Studio App Integration
 
+Olá, eu criei essa aplicação com a intenção de estudar e aprender a criar APIs para integrar modelos de LLM rodando localmente na minha máquina com aplicações front end.
+
 Este projeto integra uma interface web com uma LLM (Large Language Model) rodando localmente via LM Studio, permitindo que o usuário envie perguntas e receba respostas diretamente pelo navegador.
 
 ## Stack Utilizada
