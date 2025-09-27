@@ -11,12 +11,23 @@
     <script src="{{url_for('static', filename='expandinput.js')}}"></script>
 </head>
 <body>
+    <div class="title">
     <h1> Chat with LLM </h1>
+
+        <select name="select_language" class = "select_language" id="select_language">
+        <option value="english">English</option>
+        <option value="portuguese">Portuguese(Brazil)</option>
+    </select>
+    
+    </div>
+
+    <div class="awnser" id="awnser">You answer will appear here</div>
     <!--    -->
     <label></label>
     <textarea class="expandable_input" id = "user_input" placeholder="Digite sua mensagem: " rows="1"></textarea>
     <!--    -->
-    <button onclick="clickme()"> Send message </button>
-    <div class="awnser" id="awnser">1</div>
+
+    <button class="button" onclick="clickme()"> Send message </button>
+    
 </body>
 </html>
