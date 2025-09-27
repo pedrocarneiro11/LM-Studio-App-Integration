@@ -21,7 +21,7 @@ def home():
 
 @app.route('/chat', methods=['POST'])
 def get_chat_response():
-    prompt = request.json.get('prompt', "What is the meaning of life?")
+    prompt = request.json.get('prompt', chat.example_prompt)
     chat_instance = chat()
 
     result = asyncio.run(chat_instance.execute_chat(prompt))

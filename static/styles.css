@@ -1,6 +1,9 @@
 h1 {
     color: blue;
-    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 .message {
@@ -18,12 +21,32 @@ h1 {
 }
 
 .expandable_input {
-min-width: 95vw;
-max-width: 95vw;
+min-width: 90vw;
+max-width: 90vw;
 padding: 10px;
 border: 1px solid #ddd;
 display: block;
 margin: 12px 12px 12px 12px;
+position: relative;
+top: 70vh;
+}
+
+.select_language {
+  position: relative;
+  top: 70vh;
+  left: .5vw;
+}
+
+.button {
+  position: relative;
+  top: 60.5vh;
+  left: 91.75vw;
+  height: 8vh;
+  width: 8vh
+}
+
+.button:hover {
+  cursor: pointer;
 }
 
 label {
