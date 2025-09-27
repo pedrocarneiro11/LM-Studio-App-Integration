@@ -1,9 +1,3 @@
-# TODO: DESENVOLVER UMA API QUE PEGUE O RESULT DA FUNÇÃO EXECUTE_CHAT, E ENVIE PARA O SCRIPT.JS
-
-# TODO: a resposta da request está serializada no JSON, então no JS tem que desserializar
-
-# TODO: DESSERIALIZAR O STRING DO JAVASCRIPT E MANDAR PARA O PROMPT DA FUNÇÃO get_chat_response()
-
 from flask import Flask, jsonify, request
 
 import asyncio
